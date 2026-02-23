@@ -1,0 +1,1 @@
+Welcome to the THE_HNERYCHIAO_MIHOMO_YAMLS wiki!
